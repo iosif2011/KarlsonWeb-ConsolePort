@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>Karlson | Banna Ports</title>
+    <link rel="icon" href="TemplateData/favicon.ico">
+    <link rel="stylesheet" href="TemplateData/style.css">
+  </head>
+  <body>
+    <main class="webgl-content">
+      <header class="site-header">
+        <h1>Karlson</h1>
+      </header>
+      <div id="unityContainer" aria-label="Karlson game"></div>
+      <footer class="footer">
+        <div class="branding">
+          <span class="webgl-logo" role="img" aria-label="Unity WebGL"></span>
+          <span class="port-credit">Banna Ports</span>
+        </div>
+        <button class="fullscreen" type="button" aria-label="Toggle fullscreen" title="Fullscreen"></button>
+      </footer>
+    </main>
+    <script src="TemplateData/UnityProgress.js"></script>
+    <script src="Build/UnityLoader.js"></script>
+    <script>
+      var unityInstance = UnityLoader.instantiate("unityContainer", "Build/WebGL Build.json", {onProgress: UnityProgress});
+      document.querySelector(".fullscreen").addEventListener("click", function () {
+        if (unityInstance && unityInstance.SetFullscreen) unityInstance.SetFullscreen(1);
+      });
+    </script>
+  </body>
+</html>

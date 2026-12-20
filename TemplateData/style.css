@@ -1,0 +1,84 @@
+* { box-sizing: border-box; }
+html { color-scheme: dark; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #101216;
+  color: #e6e9ef;
+  font-family: Helvetica, Arial, sans-serif;
+}
+.webgl-content {
+  width: min(960px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 24px 0;
+}
+.site-header h1 {
+  margin: 0 0 16px;
+  font-size: 24px;
+  font-weight: 600;
+}
+#unityContainer {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 8 / 5;
+  overflow: hidden;
+  background: #231f20;
+  border-radius: 8px;
+}
+#unityContainer canvas { display: block; width: 100%; height: 100%; }
+.webgl-content .logo, .webgl-content .progress {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+.webgl-content .logo {
+  background: url('progressLogo.Dark.png') no-repeat center / contain;
+  width: 154px;
+  height: 130px;
+}
+.webgl-content .progress { height: 18px; width: 141px; margin-top: 90px; }
+.webgl-content .progress .empty {
+  background: url('progressEmpty.Dark.png') no-repeat right / cover;
+  float: right;
+  width: 100%;
+  height: 100%;
+  display: inline-block;
+}
+.webgl-content .progress .full {
+  background: url('progressFull.Dark.png') no-repeat left / cover;
+  float: left;
+  width: 0;
+  height: 100%;
+  display: inline-block;
+}
+.webgl-content .logo.Light { background-image: url('progressLogo.Light.png'); }
+.webgl-content .progress.Light .empty { background-image: url('progressEmpty.Light.png'); }
+.webgl-content .progress.Light .full { background-image: url('progressFull.Light.png'); }
+.footer, .branding {
+  display: flex;
+  align-items: center;
+}
+.footer {
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 12px;
+}
+.branding { flex-wrap: wrap; gap: 12px; }
+.webgl-logo {
+  display: inline-block;
+  width: 160px;
+  height: 32px;
+  background: url('webgl-logo.png') no-repeat left center / contain;
+  filter: brightness(0) invert(1);
+}
+.port-credit { font-size: 16px; color: #b7c5dc; }
+.fullscreen {
+  width: 38px;
+  height: 38px;
+  border: 1px solid #394251;
+  border-radius: 6px;
+  background: #202630 url('fullscreen.png') no-repeat center;
+  cursor: pointer;
+}
+.fullscreen:focus-visible { outline: 2px solid #8ab4ff; outline-offset: 3px; }
