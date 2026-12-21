@@ -8,5 +8,5 @@ Karlson and its original game assets belong to Dani. This project is shared for 
 
 Serve this folder with a static HTTP server. For example, with Python installed, run `python -m http.server 8000` from this folder, then open `http://localhost:8000/`.
 
-https://iosif2011.github.io/KarlsonWebPort/
+https://iosif2011.github.io/KarlsonWeb-ConsolePort/
 
