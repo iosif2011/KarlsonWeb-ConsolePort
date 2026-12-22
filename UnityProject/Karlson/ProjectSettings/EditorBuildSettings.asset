@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Initialize.unity
+    guid: 8c21ec3c7283e964f98ccace4f1d3c89
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 06fd5bb56ace10f4383a9873da0076e9
+  - enabled: 1
+    path: Assets/Scenes/Stages/Escape/0Tutorial.unity
+    guid: fc66e844108d58247a96f8956d49dffc
+  - enabled: 1
+    path: Assets/Scenes/Stages/Sanbox/1Sandbox0.unity
+    guid: 7b69df6fbcb0c2a46a90fb5eee37c9bb
+  - enabled: 1
+    path: Assets/Scenes/Stages/Sanbox/2Sandbox1.unity
+    guid: 97e93f62a9ad5214c908f67b8f837b62
+  - enabled: 1
+    path: Assets/Scenes/Stages/Sanbox/3Sandbox2.unity
+    guid: 8d0843fdbb9c48549af86b7308c0aa9b
+  - enabled: 1
+    path: Assets/Scenes/Stages/Escape/4Escape0.unity
+    guid: 5b8e10211bb003b4e96ab96c5ea59bee
+  - enabled: 1
+    path: Assets/Scenes/Stages/Escape/5Escape1.unity
+    guid: d20ca724999261f4cab968e0c82538db
+  - enabled: 1
+    path: Assets/Scenes/Stages/Escape/6Escape2.unity
+    guid: 775f960042d5ed349b6e2cce2cb673ec
+  - enabled: 1
+    path: Assets/Scenes/Stages/Escape/7Escape3.unity
+    guid: bfade295f999a6143aef8d4a86349e9b
+  - enabled: 1
+    path: Assets/Scenes/Stages/Sky/8Sky0.unity
+    guid: 697bc990a05d2824188d4ea67f46f3f3
+  - enabled: 1
+    path: Assets/Scenes/Stages/Sky/9Sky1.unity
+    guid: b7f4ccf15720ed24492c122efbbc861d
+  - enabled: 1
+    path: Assets/Scenes/Stages/Sky/10Sky2.unity
+    guid: 91a51ecb2d759584186106574fe25bdc
+  m_configObjects: {}

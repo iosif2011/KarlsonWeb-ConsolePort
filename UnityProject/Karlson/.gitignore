@@ -1,0 +1,15 @@
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+.vs/
+*.csproj
+*.sln
+*.suo
+*.user
+*.tmp
+
+Assets/WSATestCertificate.pfx
+Assets/WSATestCertificate.pfx.meta
+
