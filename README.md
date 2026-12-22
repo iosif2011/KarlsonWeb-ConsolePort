@@ -33,10 +33,6 @@ The signed x64 UWP `.appx` is attached to the latest GitHub release with the cer
 
 Install steps and required files are in [`XboxPort/README.md`](XboxPort/README.md). The package is for Developer Mode sideloading only; it is not an Xbox Store release and has not been tested or certified on Xbox hardware.
 
-## Publish on GitHub Pages
-
-The site entry point is the root `index.html`. In the repository settings, choose **Pages → Deploy from a branch → main → /(root)**. The `Build/` and `TemplateData/` paths remain relative so it works under the repository subpath.
-
 ## Attribution and limitations
 
 Original Karlson content belongs to Dani. This is a fan port for non-commercial preservation and learning. Recovered and reconstructed components are described in the Unity project and release notes. The Xbox build requires a trusted self-signed certificate, its VCLibs dependency, and Xbox Developer Mode; it is not a retail console package.
